@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Muhammad Farras Haykar â€” Business and Financial Systems Builder" />
+<img src="assets/header.svg" width="100%" alt="Muhammad Farras Haykar — Business and Financial Systems Builder" />
 
 <a href="https://www.linkedin.com/in/farrashaykar"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:m.farras.hn@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -40,7 +40,7 @@
 <img src="assets/s03-projects.svg" width="100%" alt="03 Selected Projects" />
 <img src="assets/projects.svg" width="100%" alt="Selected Projects" />
 
-# ðŸ§° Technology & Operating Stack
+# 🧰 Technology & Operating Stack
 <p align="center"><b>Tools used to research, analyze, automate, and build business and financial systems.</b></p>
 
 ### Business, Strategy & Operations
@@ -94,11 +94,12 @@
 <img src="assets/telemetry.svg" width="100%" alt="Contribution telemetry overview" />
 
 <div align="center">
-<img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mfarrashn-star&theme=github_dark" alt="GitHub profile details" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mfarrashn-star&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mfarrashn-star&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Languages by repository" />
-<img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=mfarrashn-star&bg_color=00000000&color=ffffff&line=53d8fb&point=e657c7&area_color=5b8cff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" alt="GitHub contribution activity" />
-<img src="https://komarev.com/ghpvc/?username=mfarrashn-star&label=PROFILE%20VIEWS&color=5B8CFF&style=flat-square" alt="Profile views" />
+<img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&theme=github_dark" alt="GitHub profile details" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=farrashaykar&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farrashaykar&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Languages by repository" />
+<img width="60%" src="https://streak-stats.demolab.com/?user=farrashaykar&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
+<img width="97%" src="https://ghchart.rshah.org/53d8fb/farrashaykar" alt="GitHub contribution heatmap" />
+<img src="https://komarev.com/ghpvc/?username=farrashaykar&label=PROFILE%20VIEWS&color=5B8CFF&style=flat-square" alt="Profile views" />
 </div>
 
 <img src="assets/s05-route.svg" width="100%" alt="05 The Route" />
@@ -108,7 +109,7 @@
 <table width="100%" border="0" cellspacing="10" cellpadding="0"><tr>
 <td width="33%" valign="top">
 
-## ðŸ¤ Collaboration
+## 🤝 Collaboration
 
 Open to work involving:
 
@@ -122,7 +123,7 @@ Open to work involving:
 <img src="assets/collaboration-panel.svg" width="100%" alt="Collaboration panel" />
 </td><td width="33%" valign="top" align="center">
 
-## ðŸ“« Contact
+## 💬 Contact
 
 <a href="mailto:m.farras.hn@gmail.com"><img src="https://img.shields.io/badge/Email-m.farras.hn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <br><br>
