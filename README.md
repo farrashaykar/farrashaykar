@@ -48,26 +48,23 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&bg_color=1F2024&title_color=F5F5F7&text_color=A1A1A6&icon_color=4DA3FF&border_color=34353B" />
-  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&bg_color=FFFFFF&title_color=1D1D1F&text_color=6E6E73&icon_color=0071E3&border_color=E2E2E7" alt="GitHub profile details for farrashaykar, including contributions and repositories" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=farrashaykar&background=1F2024&border=34353B&stroke=3A3B42&ring=4DA3FF&fire=F5A623&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=6FB5FF&sideLabels=A1A1A6&dates=8E8E93&border_radius=16" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=farrashaykar&background=FFFFFF&border=E2E2E7&stroke=E8E8ED&ring=0071E3&fire=E08600&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=0066CC&sideLabels=6E6E73&dates=86868B&border_radius=16" alt="GitHub contribution streak for farrashaykar" />
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/widget-now.svg" />
-  <img width="49%" src="assets/widget-now.svg" alt="Now widget for December 2026: currently building AnywhereMCP and a quantitative trading system; exploring AI agents, agent skills, tools, and MCP setups; open to research, collaboration, and applied AI." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/analytics.svg" />
+  <img src="assets/analytics.svg" width="100%" alt="GitHub overview for farrashaykar over the last 12 months, with contributions, active days, current and longest streaks, public repos, and stars earned." />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/calendar.svg" />
-  <img src="assets/calendar.svg" width="100%" alt="Contribution calendar for farrashaykar from December 21, 2025 to December 25, 2026, showing 4,180 contributions across the last year." />
+  <img src="assets/calendar.svg" width="100%" alt="Contribution calendar for farrashaykar over the last year, with monthly labels, weekday markers, and a Less to More legend." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/widget-now.svg" />
+  <img src="assets/widget-now.svg" width="100%" alt="Now widget showing what I am currently building, exploring, and open to." />
 </picture>
 
 </div>
 
-<sub>Summary and streak cards are pulled live from public GitHub stats services; the calendar and Now widget are generated snapshots.</sub>
+<sub>Analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>. Edit <code>tools/now.json</code> to change the Now rows.</sub>
 
 ## Selected Projects
 
@@ -80,8 +77,8 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
 
 [![GitHub stars](https://img.shields.io/github/stars/farrashaykar/AnywhereMCP?style=flat-square&label=stars&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/stargazers) [![Forks](https://img.shields.io/github/forks/farrashaykar/AnywhereMCP?style=flat-square&label=forks&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/forks) [![Latest release](https://img.shields.io/github/v/release/farrashaykar/AnywhereMCP?style=flat-square&label=release&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/releases) [![License](https://img.shields.io/github/license/farrashaykar/AnywhereMCP?style=flat-square&label=license&color=0071E3)](https://github.com/farrashaykar/AnywhereMCP/blob/main/LICENSE)
 
-- **Quantitative Trading System:** research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
-- **PorcaGames:** esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
+- **Quantitative Trading System** ([case study](https://github.com/farrashaykar/case-studies/blob/main/quant-trading-system.md)): research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
+- **PorcaGames** ([case study](https://github.com/farrashaykar/case-studies/blob/main/porcagames.md)): esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
 
 ## Experience
 
@@ -111,6 +108,8 @@ I research how AI is used in practice, including applied AI projects in operatio
 - Investment research and market intelligence, with clear data rules and evidence
 - Neural network experiments for forecasting, retrieval, and embeddings
 - Quantitative trading research: signals, backtests, and risk controls
+
+If you're working on MCP or agent tooling, or on quantitative research, email [contact.farrashaykar@gmail.com](mailto:contact.farrashaykar@gmail.com) with a short note about the problem you want to solve.
 
 ## Contact
 
