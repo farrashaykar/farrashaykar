@@ -1,7 +1,7 @@
-<div align="center">
-<img src="assets/menubar.svg" width="100%" alt="Portfolio menu bar: Profile, Research, Stack, Analytics, Projects, Experience, Contact" />
-<img src="assets/hero.svg" width="100%" alt="About Me window with a profile scan portrait of Farras Haykar, Business and Financial Systems Builder. I turn business and finance questions into working systems using research, experiments, and AI-assisted coding." />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg" />
+  <img src="assets/hero.svg" width="100%" alt="Profile card for Farras Haykar, Business and Financial Systems Builder, based in Yogyakarta. I turn business and finance questions into working systems using research, experiments, and AI-assisted coding." />
+</picture>
 
 ## Profile
 
@@ -17,7 +17,10 @@ I come from a business management background, not software engineering. I'm a vi
 
 ## Research Interests
 
-<img src="assets/research.svg" width="100%" alt="Research Interests window listing eight areas: Applied AI Projects, Operations, HR, AI in Content, Optimizing Business Processes, Investment, Neural Networks, and Quantitative Trading." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/research.svg" />
+  <img src="assets/research.svg" width="100%" alt="Research Interests cards listing eight areas: Applied AI Projects, Operations, HR, AI in Content, Optimizing Business Processes, Investment, Neural Networks, and Quantitative Trading." />
+</picture>
 
 **Publications**
 
@@ -26,7 +29,10 @@ I come from a business management background, not software engineering. I'm a vi
 
 ## Stack & Tech
 
-<img src="assets/stack.svg" width="100%" alt="Stack and Tech window with three columns: Business and Finance, Data and Code, Automation and AI." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg" />
+  <img src="assets/stack.svg" width="100%" alt="Stack and Tech cards with tool logos in three columns: Business and Finance, Data and Code, Automation and AI." />
+</picture>
 
 - **Business & Finance:** Excel & Google Sheets, financial modelling, market research, strategic planning, risk analysis, CRM & GTM, decks & visuals
 - **Data & Code:** Python, pandas, NumPy, scikit-learn, LightGBM, DuckDB, Parquet, PostgreSQL, Supabase, TypeScript, Next.js, Rust, MQL5, MetaTrader 5
@@ -38,28 +44,44 @@ I come from a business management background, not software engineering. I'm a vi
 
 <div align="center">
 
-<img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&bg_color=FFFFFF&title_color=1D1D1F&text_color=586e75&icon_color=007AFF&border_color=D2D2D7" alt="GitHub profile details for farrashaykar, including contributions and repositories" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&bg_color=1C1C1E&title_color=F5F5F7&text_color=A1A1A6&icon_color=0A84FF&border_color=3A3A3C" />
+  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrashaykar&bg_color=FFFFFF&title_color=1D1D1F&text_color=6E6E73&icon_color=007AFF&border_color=D2D2D7" alt="GitHub profile details for farrashaykar, including contributions and repositories" />
+</picture>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=farrashaykar&background=FFFFFF&border=D2D2D7&stroke=E5E5EA&ring=007AFF&fire=FF9500&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=0071E3&sideLabels=6E6E73&dates=86868B" alt="GitHub contribution streak for farrashaykar" /> <img width="49%" src="assets/widget-now.svg" alt="Now widget: currently building RAG Saham and AlphaQuant Terminal; exploring neural networks, RAG pipelines, and MCP tooling; open to research, collaboration, and applied AI projects." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=farrashaykar&background=1C1C1E&border=3A3A3C&stroke=38383A&ring=0A84FF&fire=FF9F0A&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=5AC8FA&sideLabels=A1A1A6&dates=86868B&border_radius=16" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=farrashaykar&background=FFFFFF&border=D2D2D7&stroke=E5E5EA&ring=007AFF&fire=FF9500&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=0071E3&sideLabels=6E6E73&dates=86868B&border_radius=16" alt="GitHub contribution streak for farrashaykar" />
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/widget-now.svg" />
+  <img width="49%" src="assets/widget-now.svg" alt="Now widget: currently building Quantitative Trading System; exploring neural networks, RAG pipelines, and MCP tooling; open to research, collaboration, and applied AI projects." />
+</picture>
 
-<img width="97%" src="https://ghchart.rshah.org/007aff/farrashaykar" alt="GitHub contribution heatmap for farrashaykar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/calendar.svg" />
+  <img src="assets/calendar.svg" width="100%" alt="Contribution calendar for farrashaykar over the last year" />
+</picture>
 
 </div>
 
-<sub>Cards are pulled live from public GitHub stats services.</sub>
+<sub>Summary and streak cards are pulled live from public GitHub stats services; the calendar is generated from public contributions data.</sub>
 
 ## Selected Projects
 
-<img src="assets/projects.svg" width="100%" alt="Four project windows: RAG Saham, AlphaQuant Terminal, Quantitative Trading System, and PorcaGames." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg" />
+  <img src="assets/projects.svg" width="100%" alt="Two project cards: Quantitative Trading System and PorcaGames." />
+</picture>
 
-- **RAG Saham:** Indonesian stock analysis with on-demand data, hybrid retrieval (BM25 and e5 embeddings), freshness checks, and AI-assisted analysis through n8n, MCP, and Telegram.
-- **AlphaQuant Terminal:** market intelligence and relationship mapping for stocks and macro, with screening, investigation, usage controls, and centralized AI access.
 - **Quantitative Trading System:** research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and monitoring.
 - **PorcaGames:** esports commerce and youth ecosystem venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
 
 ## Experience
 
-<img src="assets/journey.svg" width="100%" alt="Experience timeline from 2022 to 2026: Business Management at UMY, Business Development at GAOTek, Venture Building at PorcaGames, Exchange Semester at Millat Umidi University Tashkent, and Business Operations at Ruangguru and Primarajuli Sukses." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/journey.svg" />
+  <img src="assets/journey.svg" width="100%" alt="Experience timeline from 2022 to 2026: Business Management at UMY, Business Development at GAOTek, Venture Building at PorcaGames, Exchange Semester at Millat Umidi University Tashkent, and Business Operations at Ruangguru and Primarajuli Sukses." />
+</picture>
 
 - **Business Operations Associate, Ruangguru** (Nov 2026–present): Business operations at an education technology company.
 - **Supply Chain Management Development Program, PT Primarajuli Sukses** (Sep–Oct 2026): Internship at a subsidiary of PT Evershine Tex Tbk in Banten; inbound receiving, import document checks, inventory records for 500+ material items, and 17 warehouse improvement recommendations.
@@ -86,8 +108,6 @@ I research how AI is used in practice: applied AI projects in operations, HR, an
 
 <div align="center">
 
-<a href="mailto:contact.farrashaykar@gmail.com"><img src="assets/btn-email.svg" height="52" alt="Email contact.farrashaykar@gmail.com" /></a> <a href="https://www.linkedin.com/in/farrashaykar"><img src="assets/btn-linkedin.svg" height="52" alt="Connect on LinkedIn" /></a>
-
-<img src="assets/dock.svg" width="360" alt="Decorative macOS dock" />
+<a href="mailto:contact.farrashaykar@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email contact.farrashaykar@gmail.com" /></a> <a href="https://www.linkedin.com/in/farrashaykar"><img src="assets/btn-linkedin.svg" height="54" alt="Connect on LinkedIn" /></a> <a href="https://github.com/farrashaykar"><img src="assets/btn-github.svg" height="54" alt="Follow on GitHub" /></a>
 
 </div>
