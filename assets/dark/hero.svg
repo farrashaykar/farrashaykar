@@ -1,34 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Roboto,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
 <defs>
 
-  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a2e"/><stop offset="0.55" stop-color="#1c1632"/><stop offset="1" stop-color="#10221f"/></linearGradient>
-  <linearGradient id="vcGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb340"/><stop offset="1" stop-color="#ff5e7a"/></linearGradient>
-  <filter id="cardShadow" x="-12%" y="-20%" width="124%" height="160%">
-    <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.38"/>
-    <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.22"/>
-  </filter>
 </defs>
-
-  <rect x="0" y="0" width="1000" height="432" rx="28" fill="url(#wash)"/>
-  <rect x="0.5" y="0.5" width="999" height="431" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
-
-  <rect x="56" y="40" width="888" height="352" rx="28" fill="#1c1c1e" filter="url(#cardShadow)"/>
-<rect x="56.5" y="40.5" width="887" height="351" rx="27.5" fill="none" stroke="#3a3a3c" stroke-width="1"/>
-
-  <text x="500" y="90" font-size="15" font-weight="650" fill="#4da3ff" text-anchor="middle">Business &amp; Financial Systems Builder</text>
-  <text x="500" y="152" font-size="42" font-weight="700" fill="#f5f5f7" text-anchor="middle" letter-spacing="-0.5">Farras Haykar</text>
-  <text x="500" y="194" font-size="18" font-weight="400" fill="#a1a1a6" text-anchor="middle">I turn business and finance questions into working systems,</text>
-  <text x="500" y="220" font-size="18" font-weight="400" fill="#a1a1a6" text-anchor="middle">using research, experiments, and AI-assisted coding.</text>
-  <rect x="268.5" y="252" width="97" height="30" rx="15" fill="#3a2b16" stroke="#573f1e"/><text x="13" y="19.725" font-size="13.5" font-weight="600" fill="#ffb340">Vibe coder</text>
-  <rect x="374.5" y="252" width="170" height="30" rx="15" fill="#2c2c2e" stroke="#2f2f33"/><text x="13" y="19.725" font-size="13.5" font-weight="600" fill="#d1d1d6">Yogyakarta, Indonesia</text>
-  <rect x="553.5" y="252" width="178" height="30" rx="15" fill="#173a26" stroke="#23593a"/><circle cx="17" cy="15" r="3.6" fill="#30d158"/><text x="28" y="19.725" font-size="13.5" font-weight="600" fill="#6ee7a0">Open to collaboration</text>
-
-  <rect x="80" y="298" width="840" height="74" rx="16" fill="#2c2c2e" stroke="#2f2f33"/>
-  <rect x="100" y="311" width="34" height="34" rx="10" fill="url(#vcGrad)"/>
-  <g transform="translate(108 319) scale(0.75)" color="#ffffff"><path d="M12 2.4 14.1 9.9 21.6 12l-7.5 2.1L12 21.6l-2.1-7.5L2.4 12l7.5-2.1L12 2.4Z" fill="currentColor"/></g>
-  <text x="146" y="323" font-size="13.5" font-weight="700" fill="#f5f5f7">How I build</text>
-  <text x="102" y="351" font-size="13.6" font-weight="500" fill="#d1d1d6">My background is in business management, not software engineering. I use AI-assisted coding to research</text>
-  <text x="102" y="368" font-size="13.6" font-weight="500" fill="#d1d1d6">problems, test ideas quickly, and build systems that work.</text>
-  
+<rect x="0.5" y="0.5" width="999" height="419" rx="23.5" fill="#16171A"/>
+<rect x="1" y="1" width="998" height="418" rx="23" fill="none" stroke="#2A2B30" stroke-width="1"/><text x="64" y="98" font-size="14" font-weight="650" fill="#6FB5FF" letter-spacing="0.1">Business Operations · Systems Builder</text><text x="64" y="168" font-size="56" font-weight="700" fill="#F5F5F7" letter-spacing="-1.4">Farras Haykar</text><text x="64" y="206" font-size="20" font-weight="600" fill="#F5F5F7">Business Operations Associate at Ruangguru</text><text x="64" y="242" font-size="17.5" font-weight="400" fill="#A1A1A6">I turn business and finance questions into working systems,</text><text x="64" y="265" font-size="17.5" font-weight="400" fill="#A1A1A6">using research, experiments, and AI-assisted coding.</text><rect x="64" y="300" width="172" height="32" rx="16" fill="#1F2024" stroke="#34353B"/><text x="78" y="320.725" font-size="13.5" font-weight="600" fill="#C7C7CC">Yogyakarta, Indonesia</text><rect x="245" y="300" width="99" height="32" rx="16" fill="#13294A" stroke="#1E3E6B"/><text x="259" y="320.725" font-size="13.5" font-weight="600" fill="#6FB5FF">Vibe coder</text><rect x="353" y="300" width="180" height="32" rx="16" fill="#1F2024" stroke="#34353B"/><circle cx="371" cy="316" r="3.6" fill="#30D158"/><text x="382" y="320.725" font-size="13.5" font-weight="600" fill="#C7C7CC">Open to collaboration</text><rect x="660" y="60" width="276" height="300" rx="20" fill="#1F2024" stroke="#34353B"/><text x="684" y="94" font-size="12.5" font-weight="650" fill="#8E8E93" letter-spacing="0.4">At a glance</text><text x="684" y="122" font-size="12" font-weight="500" fill="#8E8E93">Now</text><text x="684" y="144" font-size="16" font-weight="650" fill="#F5F5F7">Ruangguru</text><text x="684" y="163" font-size="13" font-weight="400" fill="#A1A1A6">Business Operations Associate</text><line x1="684" y1="180" x2="912" y2="180" stroke="#2C2D32" stroke-width="1"/><text x="684" y="200" font-size="12" font-weight="500" fill="#8E8E93">Building now</text><text x="684" y="222" font-size="16" font-weight="650" fill="#F5F5F7">AnywhereMCP</text><text x="684" y="241" font-size="13" font-weight="400" fill="#A1A1A6">MCP gateway in Rust · 100+ stars</text><line x1="684" y1="258" x2="912" y2="258" stroke="#2C2D32" stroke-width="1"/><text x="684" y="278" font-size="12" font-weight="500" fill="#8E8E93">Focused on</text><text x="684" y="300" font-size="16" font-weight="650" fill="#F5F5F7">AI agents and quant systems</text><text x="684" y="319" font-size="13" font-weight="400" fill="#A1A1A6">Skills, tools, harnesses</text>
 </svg>
