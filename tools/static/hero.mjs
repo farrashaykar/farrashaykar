@@ -1,5 +1,5 @@
-// HERO — quiet two-column profile card on a soft neutral canvas (no photo, theme-aware).
-import { T, panel, svgDoc, fit, textW } from './theme.mjs';
+// HERO — Spotlight bento: tinted canvas with a soft accent glow, a frosted hero card, and three bento tiles (theme-aware).
+import { T, svgDoc, fit, textW } from './theme.mjs';
 
 function chipWidth(label, o) {
   const { dot = null, size = 13.5, weight = 600, padX = 14 } = o;
@@ -16,59 +16,69 @@ function chip(x, y, label, o) {
   return { svg: s, w };
 }
 
+// Text layers from the Figma concept are top-anchored at 100% line height; 0.86 approximates the baseline offset.
+const base = (top, size) => +(top + size * 0.86).toFixed(2);
+
 export function buildHero(P) {
-  const W = 1000, H = 420;
-  const leftX = 64;
+  const W = 1000, H = 360;
+  const defs = `<clipPath id="heroGlowClip"><rect x="0" y="0" width="${W}" height="${H}" rx="28"/></clipPath>`;
+
+  let body = `<rect x="0" y="0" width="${W}" height="${H}" rx="28" fill="${P.canvas}"/>`;
+  body += `<g clip-path="url(#heroGlowClip)">`;
+  body += `<ellipse cx="880" cy="80" rx="230" ry="230" fill="${P.accent}" opacity="0.14"/>`;
+  body += `<ellipse cx="40" cy="390" rx="180" ry="180" fill="${P.accent}" opacity="0.10"/>`;
+  body += `</g>`;
+  body += `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="27.5" fill="none" stroke="${P.canvasStroke}" stroke-width="1"/>`;
+
+  // frosted hero card
+  const cx0 = 40, cy0 = 48, cw = 560, ch = 264;
+  body += `<rect x="${cx0}" y="${cy0}" width="${cw}" height="${ch}" rx="20" fill="${P.tile}" fill-opacity="0.86" stroke="${P.tileStroke}" stroke-width="1"/>`;
+  const tx = cx0 + 28;
+  body += T(tx, base(cy0 + 28, 12.5), 'BUSINESS OPERATIONS · SYSTEMS BUILDER', { size: 12.5, weight: 650, fill: P.accentText, ls: 1.3 });
+  body += T(tx, base(cy0 + 50, 52), 'Farras Haykar', { size: 52, weight: 700, fill: P.ink, ls: -1.4 });
+  body += T(tx, base(cy0 + 116, 18), 'Business Operations Associate at Ruangguru', { size: 18, weight: 600, fill: P.ink });
   const tagline1 = 'I turn business and finance questions into working systems,';
   const tagline2 = 'through research, structured data, and automation.';
-
-  let body = panel(W, H, P, { rx: 24 });
-
-  // left: identity + positioning
-  body += T(leftX, 98, 'Business Operations · Systems Builder', { size: 14, weight: 650, fill: P.accentText, ls: 0.1 });
-  body += T(leftX, 168, 'Farras Haykar', { size: 56, weight: 700, fill: P.ink, ls: -1.4 });
-  body += T(leftX, 206, 'Business Operations Associate at Ruangguru', { size: 20, weight: 600, fill: P.ink });
-  body += T(leftX, 242, tagline1, { size: 17.5, fill: P.sub });
-  body += T(leftX, 265, tagline2, { size: 17.5, fill: P.sub });
+  body += T(tx, base(cy0 + 148, 16), tagline1, { size: 16, fill: P.sub });
+  body += T(tx, base(cy0 + 170, 16), tagline2, { size: 16, fill: P.sub });
 
   const chips = [
     { label: 'AI agents & MCP', bg: P.accentSoft, fg: P.accentText, stroke: P.accentSoftStroke },
     { label: 'Open source · Rust', bg: P.tile, fg: P.iconMuted, stroke: P.tileStroke },
     { label: 'Open to collaboration', bg: P.tile, fg: P.iconMuted, stroke: P.tileStroke, dot: P.green }
   ];
+  const gap = 8;
   const widths = chips.map((c) => chipWidth(c.label, c));
-  const gap = 9;
-  const totalW = widths.reduce((s, w) => s + w, 0) + gap * (chips.length - 1);
-  let cx = leftX;
+  let px = tx;
+  const pillY = cy0 + 212;
   chips.forEach((c, i) => {
-    body += chip(cx, 300, c.label, c).svg;
-    cx += widths[i] + gap;
+    body += chip(px, pillY, c.label, c).svg;
+    px += widths[i] + gap;
   });
+  fit('hero pills', cx0 + cw - 28 - tx, px - gap - tx);
 
-  // right: compact "at a glance" panel
-  const px = 660, py = 60, pw = 276, ph = 300, ix = px + 24, iw = pw - 46;
-  body += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="20" fill="${P.tile}" stroke="${P.tileStroke}"/>`;
-  body += T(ix, py + 34, 'At a glance', { size: 12.5, weight: 650, fill: P.tertiary, ls: 0.4 });
+  fit('hero eyebrow', cw - 56, textW('BUSINESS OPERATIONS · SYSTEMS BUILDER', 12.5, 650) + 26 * 1.3);
+  fit('hero name', cw - 56, textW('Farras Haykar', 52, 700) - 4);
+  fit('hero role', cw - 56, textW('Business Operations Associate at Ruangguru', 18, 600));
+  fit('hero tagline 1', cw - 56, textW(tagline1, 16));
+  fit('hero tagline 2', cw - 56, textW(tagline2, 16));
 
-  const rows = [
-    ['Now', 'Ruangguru', 'Business Operations Associate'],
-    ['Building now', 'AnywhereMCP', 'MCP gateway in Rust · 100+ stars'],
-    ['Focused on', 'AI agents and quant systems', 'Agent skills, tools, MCP servers']
+  // three bento tiles on the right
+  const tiles = [
+    ['NOW', 'Ruangguru', 'Business Operations Associate'],
+    ['BUILDING NOW', 'AnywhereMCP', 'MCP gateway in Rust · 100+ stars'],
+    ['FOCUSED ON', 'AI agents and quant systems', 'Agent skills, tools, MCP servers']
   ];
-  rows.forEach(([label, value, note], i) => {
-    const top = py + 62 + i * 78;
-    body += T(ix, top, label, { size: 12, weight: 500, fill: P.tertiary });
-    body += T(ix, top + 22, value, { size: 16, weight: 650, fill: P.ink });
-    body += T(ix, top + 41, note, { size: 13, fill: P.sub });
-    fit(`hero glance value ${label}`, iw, textW(value, 16, 650));
-    fit(`hero glance note ${label}`, iw, textW(note, 13));
-    if (i < rows.length - 1) body += `<line x1="${ix}" y1="${top + 58}" x2="${px + pw - 24}" y2="${top + 58}" stroke="${P.hair}" stroke-width="1"/>`;
+  const bx = 624, bw = 336, bh = 76;
+  tiles.forEach(([label, value, note], i) => {
+    const by = 48 + i * 94;
+    body += `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="18" fill="${P.tile}" stroke="${P.tileStroke}" stroke-width="1"/>`;
+    body += T(bx + 20, base(by + 14, 10.5), label, { size: 10.5, weight: 650, fill: P.tertiary, ls: 1.2 });
+    body += T(bx + 20, base(by + 30, 16), value, { size: 16, weight: 650, fill: P.ink });
+    body += T(bx + 20, base(by + 51, 12.5), note, { size: 12.5, fill: P.sub });
+    fit(`hero tile value ${label}`, bw - 40, textW(value, 16, 650));
+    fit(`hero tile note ${label}`, bw - 40, textW(note, 12.5));
   });
 
-  fit('hero tagline 1', px - leftX - 36, textW(tagline1, 17.5));
-  fit('hero tagline 2', px - leftX - 36, textW(tagline2, 17.5));
-  fit('hero role', px - leftX - 36, textW('Business Operations Associate at Ruangguru', 20, 600));
-  fit('hero name', px - leftX - 36, textW('Farras Haykar', 56, 700) - 6);
-  fit('hero chips', px - leftX - 20, totalW);
-  return svgDoc(W, H, '', body);
+  return svgDoc(W, H, defs, body);
 }

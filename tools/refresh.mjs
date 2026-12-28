@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Regenerate the dynamic profile assets from public GitHub data and tools/now.json:
-//   assets/analytics.svg, assets/widget-now.svg, assets/calendar.svg (+ dark/ variants)
+//   assets/stats.svg, assets/analytics.svg, assets/widget-now.svg, assets/calendar.svg (+ dark/ variants)
 //
 // No dependencies. Run locally with:
 //   node tools/refresh.mjs
@@ -126,6 +126,37 @@ function buildAnalytics(P, m) {
     const avail = colW - (i ? 32 : 16);
     fit(`analytics value ${label}`, avail, textW(value, 22, 700));
     fit(`analytics label ${label}`, avail, textW(label, 12.2, 500));
+  });
+  return svgDoc(W, H, body);
+}
+
+// Top-anchored Figma text layers sit at 100% line height; 0.86 approximates the baseline offset.
+const topBase = (top, size) => +(top + size * 0.86).toFixed(2);
+const STAT_ICONS = {
+  star: '<path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8L12 3.6Z"/>',
+  user: '<circle cx="12" cy="8.2" r="3.6"/><path d="M4.8 19.4c.6-3.5 3.5-5.6 7.2-5.6s6.6 2.1 7.2 5.6"/>',
+  eye: '<path d="M2.6 12s3.4-6 9.4-6 9.4 6 9.4 6-3.4 6-9.4 6-9.4-6-9.4-6Z"/><circle cx="12" cy="12" r="2.6"/>'
+};
+
+function buildStats(P, m) {
+  const W = 1000, H = 76, GAP = 12;
+  const tw = (W - GAP * 2) / 3;
+  const f = (n) => Number(n.toFixed(2));
+  const stats = [
+    ['star', 'ANYWHEREMCP STARS', String(m.stars)],
+    ['user', 'FOLLOWERS', String(m.followers)],
+    ['eye', 'PROFILE VIEWS', String(m.profileViews)]
+  ];
+  let body = `<desc>profile-views ${m.profileViews}</desc>`;
+  stats.forEach(([icon, label, value], i) => {
+    const x = i * (tw + GAP);
+    body += `<rect x="${f(x)}" y="0" width="${f(tw)}" height="${H}" rx="18" fill="${P.tile}" stroke="${P.tileStroke}" stroke-width="1"/>`;
+    body += `<rect x="${f(x + 18)}" y="20" width="36" height="36" rx="11" fill="${P.accentSoft}"/>`;
+    body += `<g transform="translate(${f(x + 27)} 29) scale(0.75)" fill="none" stroke="${P.accentText}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${STAT_ICONS[icon]}</g>`;
+    body += T(x + 68, topBase(19, 10.5), label, { size: 10.5, weight: 650, fill: P.tertiary, ls: 1.1 });
+    body += T(x + 68, topBase(35, 21), value, { size: 21, weight: 700, fill: P.ink });
+    fit(`stats label ${label}`, tw - 68 - 18, textW(label, 10.5, 650) + label.length * 1.1);
+    fit(`stats value ${label}`, tw - 68 - 18, textW(value, 21, 700));
   });
   return svgDoc(W, H, body);
 }
@@ -289,6 +320,33 @@ async function fetchProfile() {
   return { user, repos };
 }
 
+function readPrevViews() {
+  try {
+    const m = fs.readFileSync(path.join(ASSETS, 'stats.svg'), 'utf8').match(/profile-views (\d+)/);
+    return m ? Number(m[1]) : 0;
+  } catch {
+    return 0;
+  }
+}
+
+// Profile views live in the invisibly embedded komarev pixel; this badge fetch reads the current count
+// (and counts once per refresh, which is negligible next to daily views).
+async function fetchProfileViews(fallback) {
+  const url = `https://komarev.com/ghpvc/?username=${USER}&label=Profile%20views&color=0071E3&style=flat-square`;
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
+    const svg = await r.text();
+    const texts = [...svg.matchAll(/<text[^>]*>([^<]+)<\/text>/g)].map((m) => m[1].trim());
+    const num = Number(texts.at(-1));
+    if (Number.isFinite(num) && num >= 0) return num;
+    throw new Error('count not found in badge');
+  } catch (e) {
+    console.warn(`Profile views fetch failed (${e.message}); keeping ${fallback}.`);
+    return fallback;
+  }
+}
+
 function computeMetrics(days, user, repos) {
   const total = days.reduce((s, d) => s + d.count, 0);
   const activeDays = days.filter((d) => d.count > 0).length;
@@ -317,15 +375,18 @@ if (!Array.isArray(now.rows) || now.rows.length < 1 || now.rows.length > 4 || !n
   throw new Error('tools/now.json must contain 1-4 rows of ["Label", "Value"] strings');
 }
 
-const [days, { user, repos }] = await Promise.all([fetchContributions(), fetchProfile()]);
+const prevViews = readPrevViews();
+const [days, { user, repos }, profileViews] = await Promise.all([fetchContributions(), fetchProfile(), fetchProfileViews(prevViews)]);
 if (!days.length) throw new Error('No contribution days returned');
 if (days.some((d) => !d.date || typeof d.count !== 'number')) throw new Error('Unexpected contribution data shape');
 
 const metrics = computeMetrics(days, user, repos);
+metrics.profileViews = profileViews;
 const monthLabel = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date());
 
 fs.mkdirSync(DARK_DIR, { recursive: true });
 for (const [dir, P] of [[ASSETS, LIGHT], [DARK_DIR, DARK]]) {
+  fs.writeFileSync(path.join(dir, 'stats.svg'), buildStats(P, metrics), 'utf8');
   fs.writeFileSync(path.join(dir, 'analytics.svg'), buildAnalytics(P, metrics), 'utf8');
   fs.writeFileSync(path.join(dir, 'widget-now.svg'), buildNow(P, now.rows, monthLabel), 'utf8');
   fs.writeFileSync(path.join(dir, 'calendar.svg'), buildCalendar(P, days), 'utf8');

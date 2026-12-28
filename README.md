@@ -1,11 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Profile card for Farras Haykar, Business Operations Associate at Ruangguru and systems builder. I turn business and finance questions into working systems through research, structured data, and automation. The card also shows badges for AI agents and MCP, open source Rust, and open to collaboration. At a glance it shows Ruangguru as the current role, AnywhereMCP as the current build (an open-source MCP gateway in Rust with 100+ GitHub stars), and a focus on AI agents and quantitative systems." />
+  <img src="assets/hero.svg" width="100%" alt="Profile card for Farras Haykar, Business Operations Associate at Ruangguru and systems builder. I turn business and finance questions into working systems through research, structured data, and automation. The card also shows badges for AI agents and MCP, open source Rust, and open to collaboration, plus tiles for Ruangguru (now), AnywhereMCP (building now, an open-source MCP gateway in Rust with 100+ GitHub stars), and a focus on AI agents and quantitative systems." />
 </picture>
 
 <div align="center">
 
-<a href="https://github.com/farrashaykar/AnywhereMCP"><img src="https://img.shields.io/github/stars/farrashaykar/AnywhereMCP?style=for-the-badge&label=AnywhereMCP%20stars&labelColor=1D1D1F&color=0071E3" alt="AnywhereMCP GitHub stars" /></a> <a href="https://github.com/farrashaykar?tab=followers"><img src="https://img.shields.io/github/followers/farrashaykar?style=for-the-badge&label=Followers&labelColor=1D1D1F&color=0071E3" alt="GitHub followers" /></a> <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffarrashaykar&label=Profile%20views&labelColor=%231D1D1F&countColor=%230071E3&style=for-the-badge" alt="Profile views" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg" />
+  <img src="assets/stats.svg" width="100%" alt="Profile stats: AnywhereMCP GitHub stars, GitHub followers, and profile views." />
+</picture>
+
+<!-- view counter: invisible pixel, counted by komarev and read weekly by tools/refresh.mjs into assets/stats.svg -->
+<img src="https://komarev.com/ghpvc/?username=farrashaykar&style=pixel" width="1" height="1" alt="" />
 
 </div>
 
@@ -56,7 +62,7 @@ I usually work on the business side of a problem. I frame it, structure the data
 
 </div>
 
-<sub>Analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>.</sub>
+<sub>Stats, analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>.</sub>
 
 ## Selected Projects
 
