@@ -53,7 +53,7 @@ export function buildHero(P) {
   const rows = [
     ['Now', 'Ruangguru', 'Business Operations Associate'],
     ['Building now', 'AnywhereMCP', 'MCP gateway in Rust · 100+ stars'],
-    ['Focused on', 'AI agents and quant systems', 'Skills, tools, harnesses']
+    ['Focused on', 'AI agents and quant systems', 'Agent skills, tools, MCP servers']
   ];
   rows.forEach(([label, value, note], i) => {
     const top = py + 62 + i * 78;
