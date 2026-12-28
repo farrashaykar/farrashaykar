@@ -22,7 +22,7 @@ const TOKEN = process.env.GITHUB_TOKEN || '';
 const UA = 'farrashaykar-profile-refresh';
 
 // ---------------------------------------------------------------------------
-// Palettes + SVG helpers (keep in sync with the static asset generator)
+// Palettes + SVG helpers (keep in sync with tools/static/theme.mjs)
 // ---------------------------------------------------------------------------
 
 const LIGHT = {

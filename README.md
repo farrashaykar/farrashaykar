@@ -1,20 +1,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Profile card for Farras Haykar, Business Operations Associate at Ruangguru and systems builder, based in Yogyakarta. I turn business and finance questions into working systems using research, experiments, and AI-assisted coding. Currently building AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, and focused on AI agents and quantitative systems." />
+  <img src="assets/hero.svg" width="100%" alt="Profile card for Farras Haykar, Business Operations Associate at Ruangguru and systems builder. I turn business and finance questions into working systems through research, structured data, and automation. Badges: AI agents and MCP, open source Rust, open to collaboration. At a glance: now at Ruangguru, building AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, focused on AI agents and quantitative systems." />
 </picture>
+
+<div align="center">
+
+<a href="https://github.com/farrashaykar/AnywhereMCP"><img src="https://img.shields.io/github/stars/farrashaykar/AnywhereMCP?style=for-the-badge&label=AnywhereMCP%20stars&labelColor=1D1D1F&color=0071E3" alt="AnywhereMCP GitHub stars" /></a> <a href="https://github.com/farrashaykar?tab=followers"><img src="https://img.shields.io/github/followers/farrashaykar?style=for-the-badge&label=Followers&labelColor=1D1D1F&color=0071E3" alt="GitHub followers" /></a> <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffarrashaykar&label=Profile%20views&labelColor=%231D1D1F&countColor=%230071E3&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 ## Profile
 
-I'm Farras Haykar, based in Yogyakarta. I currently work as a Business Operations Associate at Ruangguru. Outside of that, I build systems for financial and market analysis and open-source tooling for AI agents.
-
-I come from a business management background, not software engineering. I'm a vibe coder: I use AI-assisted coding to research problems, test ideas quickly, and build working systems. My part is the business side: framing the problem, structuring the data, setting the rules, and checking whether the output is useful.
+I'm Farras Haykar, a systems builder working where business operations, finance, and AI infrastructure meet. I turn business and finance questions into working systems: framing the problem, structuring the data, setting the rules, and checking whether the output holds up.
 
 I'm building toward a body of work in AI-agent infrastructure: reusable agent skills, tools, and MCP servers that connect agents to real business systems.
 
-- **Based in:** Yogyakarta, Indonesia
-- **Current role:** Business Operations Associate at Ruangguru (since Nov 2026)
+- **Current role:** Business Operations Associate at Ruangguru
 - **Building now:** [AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP), an open-source MCP gateway in Rust
-- **Education:** Management and Business, UMY (2022–2026); exchange semester at Millat Umidi University, Tashkent (2025)
 - **Focus:** AI agents, agent infrastructure, optimization, finance, data, automation
 - **Open to:** Research, collaboration, and applied AI or agent infrastructure projects
 
@@ -24,11 +26,6 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/research.svg" />
   <img src="assets/research.svg" width="100%" alt="Research Interests cards listing ten areas: Applied AI Projects, AI Agents, Agent Infrastructure, Operations, HR, AI in Content, Optimizing Business Processes, Investment, Neural Networks, and Quantitative Trading." />
 </picture>
-
-**Publications**
-
-- Analysis of Factors That Influence the Interest in Saving in Islamic Banks in Muhammadiyah University Students Yogyakarta
-- The Influence of Training and Development on Employee Performance: The Mediating Role of Organizational Commitment and Career Development (Study at Academics Hospital)
 
 ## Stack & Tech
 
@@ -41,7 +38,7 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
 - **Data & Code:** Python, pandas, NumPy, scikit-learn, LightGBM, DuckDB, Parquet, PostgreSQL, Supabase, TypeScript, Next.js, Rust, MQL5, MetaTrader 5, FastAPI, API testing & scripting
 - **Automation & AI:** n8n, Docker, Git & GitHub, GitHub Actions, MCP servers, RAG & embeddings, LLM agents, agent skills & tooling, local models (Ollama), Cloudflare Tunnel & R2
 
-<sub>Tools that show up in my repos and daily work. Code is mostly written with AI assistance.</sub>
+<sub>Tools that show up in my repos and daily work.</sub>
 
 ## Analytics
 
@@ -64,7 +61,7 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
 
 </div>
 
-<sub>Analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>. Edit <code>tools/now.json</code> to change the Now rows.</sub>
+<sub>Analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>.</sub>
 
 ## Selected Projects
 
@@ -75,28 +72,8 @@ I'm building toward a body of work in AI-agent infrastructure: reusable agent sk
 
 **AnywhereMCP** ([repository](https://github.com/farrashaykar/AnywhereMCP)) is a lightweight, self-hosted MCP gateway built in Rust. It connects AI agents from web or desktop clients to development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation. The project is MIT-licensed and has 100+ stars, 14 forks, 18 topics, and a v1.0.0 release.
 
-[![GitHub stars](https://img.shields.io/github/stars/farrashaykar/AnywhereMCP?style=flat-square&label=stars&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/stargazers) [![Forks](https://img.shields.io/github/forks/farrashaykar/AnywhereMCP?style=flat-square&label=forks&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/forks) [![Latest release](https://img.shields.io/github/v/release/farrashaykar/AnywhereMCP?style=flat-square&label=release&color=0071E3&logo=github&logoColor=white)](https://github.com/farrashaykar/AnywhereMCP/releases) [![License](https://img.shields.io/github/license/farrashaykar/AnywhereMCP?style=flat-square&label=license&color=0071E3)](https://github.com/farrashaykar/AnywhereMCP/blob/main/LICENSE)
-
 - **Quantitative Trading System** ([case study](https://github.com/farrashaykar/case-studies/blob/main/quant-trading-system.md)): research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
 - **PorcaGames** ([case study](https://github.com/farrashaykar/case-studies/blob/main/porcagames.md)): esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
-
-## Experience
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/journey.svg" />
-  <img src="assets/journey.svg" width="100%" alt="Experience timeline from 2023 to 2026: Business Development at GAOTek, Vice President at GESFID, Co-Founder and CEO at PorcaGames, Exchange Semester at Millat Umidi University Tashkent, Supply Chain Intern at Primarajuli Sukses, and Business Operations at Ruangguru." />
-</picture>
-
-- **Business Operations Associate, Ruangguru** (Nov 2026–present): Business operations at an education technology company.
-- **Supply Chain Management Development Program, PT Primarajuli Sukses** (Sep–Oct 2026): Internship at a subsidiary of PT Evershine Tex Tbk in Banten; inbound receiving, import document checks, inventory records for 500+ material items, and 17 warehouse improvement recommendations.
-- **Chief Executive Officer, PorcaGames Indonesia** (Mar–Nov 2024): Ran the venture end to end with a four-member team; P2MW 2024 funding awardee, KMI Expo XV finalist, sales up 144% from Q2 to Q3 2024.
-- **Vice President, Group of Economics Students for Future Indonesia Development** (Sep 2023–Sep 2024): Coordinated 20+ programs and led 50 members across four divisions, including budget tracking and activity reports.
-- **Business Development, GAOTek Inc.** (Mar–Jun 2023): Managed a B2B outreach pipeline of 180+ companies and 500+ executive contacts, with weekly reporting on outreach performance.
-
-## Education
-
-- **Universitas Muhammadiyah Yogyakarta:** Bachelor's in Management and Business (International Program), 2022–2026.
-- **Millat Umidi University, Tashkent:** Exchange semester in Business Management, Feb–May 2025 (one-semester exchange, not a degree).
 
 ## Collaboration
 

@@ -1,0 +1,94 @@
+// SELECTED PROJECTS — featured open-source card on top, two compact cards below.
+import { T, panel, svgDoc, fit, textW } from './theme.mjs';
+import { iconAt } from './icons.mjs';
+
+const TERMINAL = `<path d="M5 8.2 9.6 12 5 15.8M12.2 15.8h6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const GAMEPAD = `<path d="M7.6 8h8.8a4.6 4.6 0 0 1 4.5 5.5l-.6 3a2.2 2.2 0 0 1-4 1l-1.2-1.7H8.9l-1.2 1.7a2.2 2.2 0 0 1-4-1l-.6-3A4.6 4.6 0 0 1 7.6 8Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8 10.9v3M6.5 12.4h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="15.3" cy="12.5" r="1.1" fill="currentColor"/><circle cx="17.5" cy="10.7" r="1.1" fill="currentColor"/>`;
+const SHIELD = `<path d="M12 3.2 5 5.6v5.2c0 4.2 2.8 7.4 7 9 4.2-1.6 7-4.8 7-9V5.6L12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m8.8 11.8 2.2 2.2 4.3-4.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+function glyph(kind, x, y, size, color) {
+  const map = { terminal: TERMINAL, gamepad: GAMEPAD, shield: SHIELD };
+  const s = size / 24;
+  return `<g transform="translate(${x} ${y}) scale(${s})" color="${color}">${map[kind]}</g>`;
+}
+
+function chip(x, y, label, P, o = {}) {
+  const { size = 12.4, weight = 600, h = 27, padX = 11, bg = P.canvas, fg = P.iconMuted, stroke = P.tileStroke } = o;
+  const w = Math.ceil(textW(label, size, weight) + padX * 2);
+  const svg = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${bg}" stroke="${stroke}"/>` +
+    T(x + padX, y + h / 2 + size * 0.35, label, { size, weight, fill: fg });
+  return { svg, w };
+}
+
+export function buildProjects(P) {
+  const W = 1000, H = 516, X0 = 56, Y0 = 28;
+  let body = panel(W, H, P, { rx: 24 });
+
+  // featured: AnywhereMCP
+  const fx = X0, fy = Y0, fw = 888, fh = 212;
+  body += `<rect x="${fx}" y="${fy}" width="${fw}" height="${fh}" rx="20" fill="${P.tile}" stroke="${P.tileStroke}"/>`;
+  body += `<rect x="${fx + 28}" y="${fy + 28}" width="52" height="52" rx="14" fill="${P.tile}" stroke="${P.tileStroke}"/>`;
+  body += glyph('terminal', fx + 42, fy + 42, 24, P.accent);
+  body += T(fx + 98, fy + 46, 'AnywhereMCP', { size: 26, weight: 700, fill: P.ink, ls: -0.4 });
+  fit('project AnywhereMCP title', 480, textW('AnywhereMCP', 26, 700));
+  const ox = fx + 98 + textW('AnywhereMCP', 26, 700) + 14;
+  body += T(ox, fy + 44, 'Open source · Rust · MIT', { size: 13.5, weight: 600, fill: P.accentText });
+  body += T(fx + 98, fy + 71, 'Self-hosted MCP gateway in Rust', { size: 15.5, weight: 600, fill: P.ink });
+  body += T(fx + 98, fy + 96, 'Connect AI agents from web or desktop clients to your machines, servers, and VPS', { size: 14.3, fill: P.sub });
+  body += T(fx + 98, fy + 117, 'through secure tunnels, with scoped permissions, human approvals, shared memory, and jobs.', { size: 14.3, fill: P.sub });
+  fit('project AnywhereMCP desc1', fw - 98 - 28, textW('Connect AI agents from web or desktop clients to your machines, servers, and VPS', 14.3));
+  fit('project AnywhereMCP desc2', fw - 98 - 28, textW('through secure tunnels, with scoped permissions, human approvals, shared memory, and jobs.', 14.3));
+  body += `<rect x="${fx + 26}" y="${fy + 138}" width="${fw - 52}" height="1" fill="${P.hair}"/>`;
+  const meta = [
+    ['100+', 'GitHub stars'],
+    ['14', 'Forks'],
+    ['v1.0.0', 'Latest release'],
+    ['18', 'Topics and integrations']
+  ];
+  meta.forEach(([value, label], i) => {
+    const mx = fx + 30 + i * 214;
+    body += T(mx, fy + 172, value, { size: 19, weight: 700, fill: P.ink });
+    body += T(mx, fy + 191, label, { size: 12.5, fill: P.sub });
+  });
+
+  // two compact cards
+  const cards = [
+    {
+      x: X0, y: Y0 + fh + 16, w: 436, h: 232,
+      kind: 'shield', name: 'Quantitative Trading System', tag: 'Personal system',
+      tagline: 'Research and paper-trading system for CFDs',
+      desc: ['FX, gold, and index strategies with backtests,', 'hard risk controls, and live monitoring.'],
+      chips: ['Financial Systems', 'Risk', 'Research']
+    },
+    {
+      x: X0 + 436 + 16, y: Y0 + fh + 16, w: 436, h: 232,
+      kind: 'gamepad', name: 'PorcaGames', tag: 'Venture · P2MW 2024',
+      tagline: 'Funded esports commerce venture',
+      desc: ['Built acquisition funnels, monetization, and partnerships,', 'plus cross-functional operations for post-funding growth.'],
+      chips: ['Venture Building', 'GTM', 'Operations']
+    }
+  ];
+  cards.forEach((c) => {
+    body += `<rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" rx="20" fill="${P.tile}" stroke="${P.tileStroke}"/>`;
+    body += `<rect x="${c.x + 24}" y="${c.y + 24}" width="44" height="44" rx="12" fill="${P.canvas}" stroke="${P.tileStroke}"/>`;
+    body += glyph(c.kind, c.x + 35, c.y + 35, 22, P.accent);
+    body += T(c.x + 80, c.y + 46, c.name, { size: 19.5, weight: 700, fill: P.ink, ls: -0.2 });
+    body += T(c.x + 80, c.y + 64, c.tag, { size: 12.8, weight: 600, fill: P.accentText });
+    fit(`project title ${c.name}`, c.w - 80 - 20, textW(c.name, 19.5, 700));
+    fit(`project tag ${c.name}`, c.w - 80 - 20, textW(c.tag, 12.8, 600));
+    body += T(c.x + 24, c.y + 106, c.tagline, { size: 14.8, weight: 600, fill: P.ink });
+    fit(`project tagline ${c.name}`, c.w - 48, textW(c.tagline, 14.8, 600));
+    body += T(c.x + 24, c.y + 131, c.desc[0], { size: 14.2, fill: P.sub });
+    body += T(c.x + 24, c.y + 151, c.desc[1], { size: 14.2, fill: P.sub });
+    fit(`project desc ${c.name} l1`, c.w - 48, textW(c.desc[0], 14.2));
+    fit(`project desc ${c.name} l2`, c.w - 48, textW(c.desc[1], 14.2));
+    let px = c.x + 24;
+    for (const ch of c.chips) {
+      const p = chip(px, c.y + 176, ch, P, { bg: P.canvas });
+      body += p.svg;
+      px += p.w + 7;
+    }
+    fit(`project chips ${c.name}`, c.w - 48, px - c.x - 24);
+  });
+  return svgDoc(W, H, '', body);
+}
