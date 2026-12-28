@@ -68,10 +68,12 @@ I usually work on the business side of a problem. I frame it, structure the data
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg" />
-  <img src="assets/projects.svg" width="100%" alt="Three project cards: AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, 14 forks, release v1.0.0, and 18 topics; Quantitative Trading System; and PorcaGames." />
+  <img src="assets/projects.svg" width="100%" alt="Four project cards: AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, 14 forks, release v1.0.0, and 18 topics; not-just-x, an anti-slop and humanizer skill at v0.3.0 with 11 writing mediums, 3 languages, and zero dependencies; Quantitative Trading System; and PorcaGames." />
 </picture>
 
 [AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP) is a self-hosted MCP gateway written in Rust. It connects AI agents from web or desktop clients to development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation. It is MIT-licensed, with 100+ stars, 14 forks, 18 topics, and a v1.0.0 release.
+
+[not-just-x](https://github.com/farrashaykar/not-just-x) is an anti-slop and humanizer skill for text in English, Indonesian, and Mandarin (beta). It flags the habits that make writing sound machine-made, explains why, and rewrites the passage while keeping facts, numbers, and the writer's voice. It ships as a Claude Code plugin and a plain skill folder (Markdown references plus small Node scripts, zero dependencies) and is at v0.3.0 under the MIT license.
 
 - Quantitative Trading System ([case study](https://github.com/farrashaykar/case-studies/blob/main/quant-trading-system.md)): research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
 - PorcaGames ([case study](https://github.com/farrashaykar/case-studies/blob/main/porcagames.md)): esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
