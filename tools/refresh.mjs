@@ -143,7 +143,7 @@ function buildStats(P, m) {
   const tw = (W - GAP * 2) / 3;
   const f = (n) => Number(n.toFixed(2));
   const stats = [
-    ['star', 'ANYWHEREMCP STARS', String(m.stars)],
+    ['star', 'GITHUB STARS', String(m.stars)],
     ['user', 'FOLLOWERS', String(m.followers)],
     ['eye', 'PROFILE VIEWS', String(m.profileViews)]
   ];

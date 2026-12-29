@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg" />
-  <img src="assets/stats.svg" width="100%" alt="Profile stats: AnywhereMCP GitHub stars, GitHub followers, and profile views." />
+  <img src="assets/stats.svg" width="100%" alt="Profile stats: GitHub stars, GitHub followers, and profile views." />
 </picture>
 
 <!-- view counter: invisible pixel, counted by komarev and read weekly by tools/refresh.mjs into assets/stats.svg -->
@@ -24,6 +24,22 @@ I usually work on the business side of a problem. I frame it, structure the data
 - Building [AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP), an open-source MCP gateway in Rust
 - Focused on AI agents, agent infrastructure, optimization, finance, data, and automation
 - Open to research, collaboration, and applied AI or agent infrastructure projects
+
+## Featured Projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg" />
+  <img src="assets/projects.svg" width="100%" alt="Five project cards: AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, 14 forks, release v1.0.1, and 18 topics; not-just-x, an anti-slop and humanizer skill with 600+ GitHub stars, v0.6.0, 11 writing mediums, and 3 languages; content-agent-kit, a content workflow kit with 12 formats, 11 channels, 2 languages, and v0.1.0; Quantitative Trading System; and PorcaGames." />
+</picture>
+
+[AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP) is a self-hosted MCP gateway written in Rust. It connects AI agents from web or desktop clients to development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation. It is MIT-licensed, with 100+ stars, 14 forks, 18 topics, and a v1.0.1 release.
+
+[not-just-x](https://github.com/farrashaykar/not-just-x) is an anti-slop and humanizer skill for text in English, Indonesian, and Mandarin (beta). It flags the habits that make writing sound machine-made, explains why, and rewrites the passage while keeping facts, numbers, and the writer's voice. It ships as a Claude Code plugin and a plain skill folder (Markdown references plus small Node scripts, zero dependencies) and is at v0.6.0 under the MIT license.
+
+[content-agent-kit](https://github.com/farrashaykar/content-agent-kit) is a content workflow kit for AI agents. It carries one idea from brief and research to outline, draft, humanizing, fact-check, QA, and repurposing across 12 formats and 11 channels in English and Indonesian. It ships a self-contained skill folder and a zero-dependency Node CLI with evidence and QA gates, built around the not-just-x engine, and is at v0.1.0 under the MIT license.
+
+- Quantitative Trading System ([case study](https://github.com/farrashaykar/case-studies/blob/main/quant-trading-system.md)): research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
+- PorcaGames ([case study](https://github.com/farrashaykar/case-studies/blob/main/porcagames.md)): esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
 
 ## Research Interests
 
@@ -63,20 +79,6 @@ I usually work on the business side of a problem. I frame it, structure the data
 </div>
 
 <sub>Stats, analytics, calendar, and Now widget are generated from public GitHub data and refreshed weekly by <a href="https://github.com/farrashaykar/farrashaykar/actions/workflows/refresh-profile.yml">GitHub Actions</a>.</sub>
-
-## Selected Projects
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg" />
-  <img src="assets/projects.svg" width="100%" alt="Four project cards: AnywhereMCP, an open-source MCP gateway in Rust with 100+ GitHub stars, 14 forks, release v1.0.0, and 18 topics; not-just-x, an anti-slop and humanizer skill at v0.3.0 with 11 writing mediums, 3 languages, and zero dependencies; Quantitative Trading System; and PorcaGames." />
-</picture>
-
-[AnywhereMCP](https://github.com/farrashaykar/AnywhereMCP) is a self-hosted MCP gateway written in Rust. It connects AI agents from web or desktop clients to development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation. It is MIT-licensed, with 100+ stars, 14 forks, 18 topics, and a v1.0.0 release.
-
-[not-just-x](https://github.com/farrashaykar/not-just-x) is an anti-slop and humanizer skill for text in English, Indonesian, and Mandarin (beta). It flags the habits that make writing sound machine-made, explains why, and rewrites the passage while keeping facts, numbers, and the writer's voice. It ships as a Claude Code plugin and a plain skill folder (Markdown references plus small Node scripts, zero dependencies) and is at v0.3.0 under the MIT license.
-
-- Quantitative Trading System ([case study](https://github.com/farrashaykar/case-studies/blob/main/quant-trading-system.md)): research and paper trading for FX, gold, and index CFDs, with backtests, hard risk limits, and live monitoring.
-- PorcaGames ([case study](https://github.com/farrashaykar/case-studies/blob/main/porcagames.md)): esports commerce venture, P2MW 2024 funded; sales grew 144% from Q2 to Q3 2024.
 
 ## Collaboration
 
