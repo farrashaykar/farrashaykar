@@ -57,21 +57,21 @@ export function buildProjects(P) {
       icon: 'terminal', name: 'AnywhereMCP', tag: 'Open source · Rust · MIT',
       tagline: 'Self-hosted MCP gateway in Rust',
       desc: ['Connect AI agents from web or desktop clients to your machines, servers, and VPS', 'through secure tunnels, with scoped permissions, human approvals, shared memory, and jobs.'],
-      meta: [['100+', 'GitHub stars'], ['14', 'Forks'], ['v1.0.1', 'Latest release'], ['18', 'Topics and integrations']]
+      meta: [['100+', 'GitHub stars'], ['15', 'Forks'], ['v1.0.1', 'Latest release'], ['18', 'Topics and integrations']]
     },
     {
       fx: X0, fy: Y0 + FH + GAP, fw: 888, fh: FH,
-      icon: 'pen', name: 'not-just-x', tag: 'Open source · MIT · v0.6.0',
+      icon: 'pen', name: 'not-just-x', tag: 'Open source · MIT · v0.21.0',
       tagline: 'Anti-slop and humanizer skill for every medium',
       desc: ['Flags the habits that make English, Indonesian, and Mandarin text sound machine-made,', "then rewrites them while keeping facts, numbers, and the writer's voice. Zero dependencies."],
-      meta: [['600+', 'GitHub stars'], ['v0.6.0', 'Latest release'], ['11', 'Writing mediums'], ['3', 'Languages · EN ID ZH']]
+      meta: [['600+', 'GitHub stars'], ['v0.21.0', 'Latest release'], ['11', 'Writing mediums'], ['3', 'Languages · EN ID ZH']]
     },
     {
       fx: X0, fy: Y0 + 2 * (FH + GAP), fw: 888, fh: FH,
       icon: 'layers', name: 'content-agent-kit', tag: 'Open source · MIT · v0.1.0',
       tagline: 'Content workflow kit for AI agents',
-      desc: ['Carries one idea from brief and research to draft, humanizing, fact-check, QA, and repurposing', 'across 12 formats and 11 channels in English and Indonesian, with a zero-dependency CLI.'],
-      meta: [['v0.1.0', 'Current version'], ['12', 'Formats'], ['11', 'Channels'], ['2', 'Languages · EN ID']]
+      desc: ['Carries one idea from brief and research to draft, humanizing, fact-check, QA, and repurposing', 'across 16 formats and 11 channels in English and Indonesian, plus a Chinese pack. Zero-dependency CLI.'],
+      meta: [['v0.1.0', 'Latest release'], ['16', 'Formats'], ['11', 'Channels'], ['EN · ID · ZH', 'Languages']]
     }
   ];
   featured.forEach((c) => { body += featuredCard(P, c); });
